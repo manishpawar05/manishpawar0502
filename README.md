@@ -7,7 +7,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=manishpawar0502&label=Profile%20views&color=0e75b6&style=flat" alt="manishpawar0502" /> </p>
 
-- 🌱 I’m currently learning **Excel,SQL, Power BI ,Tableau, Python**
+- 🌱 I’m currently working as a Senior Reporting Analyst **Excel,SQL, Power BI ,Tableau, Python**
 
 - 💬 Ask me about **manishpawar0502@gmail.com**
 
