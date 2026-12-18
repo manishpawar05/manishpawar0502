@@ -1,27 +1,42 @@
-![logo](https://github.com/manishpawar0502/manishpawar0502/blob/main/data-analytics-trimmed-650.webp)
- 
- <h1 align="center">Hi 👋, I'm Manish Pawar</h1>
-<h3 align="center">A passionate Business data Analyst from Italy</h3>
+ <div align="center">
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+    <img alt="Manish Pawar — Senior Business Analyst & BI Banner" src="./dark.svg" width="100%">
+  </picture>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=manishpawar0502&label=Profile%20views&color=0e75b6&style=flat" alt="manishpawar0502" /> </p>
+  <br/>
 
-- 🌱 I’m currently working as a Senior Reporting Analyst **Excel,SQL, Power BI ,Tableau, Python**
+  <!-- Badges -->
+  <a href="https://www.linkedin.com">
+    <img src="https://img.shields.io/badge/LinkedIn-30K%2B%20Community-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <img src="https://img.shields.io/badge/Microsoft%20Certified-PL--300-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="PL-300">
+  <img src="https://img.shields.io/badge/Google-Data%20Analytics-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Data Analytics">
+  <img src="https://img.shields.io/badge/Domain-BA%20%7C%20BI%20%7C%20SQL-0EA5E9?style=for-the-badge" alt="Domain">
 
-- 💬 Ask me about **manishpawar0502@gmail.com**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/manishpawar0502" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="manishpawar0502" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/manishpawar0502" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="manishpawar0502" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/manishpawar0502" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="manishpawar0502" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/manishpawar0502" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="manishpawar0502" height="30" width="40" /></a>
-</p>
+<br/>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=manishpawar0502&show_icons=true&locale=en&layout=compact" alt="manishpawar0502" /></p>
+## About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=manishpawar0502&show_icons=true&locale=en" alt="manishpawar0502" /></p>
+Senior Business Analyst (**5+ years**) bridging requirements engineering, process architecture, and BI analytics across international teams. I translate ambiguous operational problems into **BRDs, FRDs/FSDs, BPMN flows, SQL validations, and executive Power BI / Tableau dashboards**.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=manishpawar0502&" alt="manishpawar0502" /></p>
+- **Focus Areas:** Requirements Elicitation, Stakeholder Workshops, AS-IS / TO-BE Process Design, Agile/Scrum, UAT, Data Modeling & Reconciliation
+- **Target Roles:** Senior Business Analyst, Business Systems Analyst, Technical/IT BA, Data & BI BA (India, Australia, Netherlands, UAE/Dubai)
 
+## Core Stack
+
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **BI & Visualization** | Power BI (DAX, Power Query, RLS), Tableau, Advanced Excel |
+| **Querying & Data** | SQL (T-SQL, MySQL, MariaDB, CTEs, Window Functions), Python, Data Modeling |
+| **BA & Delivery** | BRD / FRD / FSD, BPMN 2.0, Jira, Confluence, Figma, Balsamiq, Postman, UAT |
+| **Cloud & Warehousing** | Snowflake, BigQuery, Redshift, Git/GitHub |
+
+## Connect
+
+- **Email:** manishpawar0502@gmail.com
+- **Phone:** +91 7724014864
