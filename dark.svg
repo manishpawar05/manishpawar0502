@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Manish Pawar banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .title { font: 700 42px system-ui, -apple-system, Segoe UI, Roboto, sans-serif; fill: #f8fafc; }
+      .sub { font: 500 20px system-ui, -apple-system, Segoe UI, Roboto, sans-serif; fill: #94a3b8; }
+      .chip-t { font: 600 15px system-ui, -apple-system, Segoe UI, Roboto, sans-serif; fill: #e2e8f0; }
+      @keyframes pulseLine {
+        0%, 100% { stroke-dashoffset: 0; opacity: 0.9; }
+        50% { stroke-dashoffset: 24; opacity: 0.5; }
+      }
+      .anim-line { stroke-dasharray: 12 12; animation: pulseLine 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)" />
+  <rect width="1200" height="320" rx="20" fill="url(#glow)" />
+  <rect x="24" y="24" width="1152" height="272" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.14" />
+
+  <line x1="64" y1="68" x2="540" y2="68" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" class="anim-line" />
+  <text x="64" y="128" class="title">Hi, I'm Manish Pawar</text>
+  <text x="64" y="168" class="sub">Senior Business Analyst · PL-300 Certified · SQL, Power BI &amp; Tableau</text>
+
+  <g transform="translate(64, 206)">
+    <rect width="170" height="38" rx="19" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="85" y="24" text-anchor="middle" class="chip-t">BRD / FRD / BPMN</text>
+
+    <rect x="184" width="160" height="38" rx="19" fill="#6366f1" fill-opacity="0.16" stroke="#818cf8" stroke-opacity="0.45" />
+    <text x="264" y="24" text-anchor="middle" class="chip-t">Agile &amp; UAT</text>
+
+    <rect x="358" width="195" height="38" rx="19" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.45" />
+    <text x="455" y="24" text-anchor="middle" class="chip-t">30K+ LinkedIn Reach</text>
+  </g>
+
+  
+  <g transform="translate(830, 74)">
+    <rect width="296" height="172" rx="14" fill="#020617" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.12" />
+    <rect x="36" y="102" width="38" height="44" rx="6" fill="#38bdf8" fill-opacity="0.75" />
+    <rect x="96" y="70" width="38" height="76" rx="6" fill="#818cf8" fill-opacity="0.8" />
+    <rect x="156" y="46" width="38" height="100" rx="6" fill="#34d399" fill-opacity="0.85" />
+    <rect x="216" y="84" width="38" height="62" rx="6" fill="#f2c811" fill-opacity="0.8" />
+  </g>
+</svg>
